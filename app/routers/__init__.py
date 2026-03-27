@@ -1,0 +1,1 @@
+from app.routers.pokemon import router as pokemon_router

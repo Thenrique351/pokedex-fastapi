@@ -1,0 +1,1 @@
+from app.schemas.pokemon import Pokemon, PokemonCreate, PokemonUpdate
